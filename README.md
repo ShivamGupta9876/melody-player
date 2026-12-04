@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Melody Player
+
+Music Player using JavaScript ● Create a music player interface using HTML & styled with CSS. ● Use JavaScript for audio control (play, pause, next, previous). ● Add functionality for showing song title, artist, duration. ● Include a progress bar and volume control. ● Bonus: Add playlist and autoplay features.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/61e85a4b-3fc9-4647-9eab-64d46c4c6c2f).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
